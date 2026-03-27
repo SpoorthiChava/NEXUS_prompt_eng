@@ -1,0 +1,10 @@
+node_modules
+.env
+dist
+build
+.DS_Store
+.idea
+.vscode
+*.log
+canteen-backend/node_modules
+canteen-backend/.env
